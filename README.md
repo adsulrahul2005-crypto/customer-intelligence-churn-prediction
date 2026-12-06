@@ -1,17 +1,27 @@
-
 # Customer Intelligence & Churn Prediction Platform
 
-## Project Overview
+## 🚀 Live Demo
+
+**Live Application:** [Open Live Dashboard](https://customer-intelligence-churn-prediction-tldxdnksf2kypnkf62arzb.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/adsulrahul2005-crypto/customer-intelligence-churn-prediction)
+
+---
+
+## 📌 Project Overview
+
 Customer Intelligence & Churn Prediction Platform is a Machine Learning based application that analyzes customer data and predicts the probability of customer churn.
 
 The project helps businesses identify customers who are likely to leave and understand customer behavior through interactive analytics and visualizations.
 
-## Problem Statement
+## 🎯 Problem Statement
+
 Customer churn is a major challenge for subscription-based businesses. Losing customers can affect business revenue.
 
 This project uses Machine Learning and Data Analytics to identify potential churn customers and provide useful business insights.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - NumPy
@@ -24,7 +34,8 @@ This project uses Machine Learning and Data Analytics to identify potential chur
 - Plotly
 - Joblib
 
-## Machine Learning
+## 🤖 Machine Learning
+
 - Logistic Regression
 - Random Forest
 - Data Preprocessing
@@ -33,7 +44,7 @@ This project uses Machine Learning and Data Analytics to identify potential chur
 - Churn Probability Prediction
 - Customer Risk Segmentation
 
-## Dashboard Features
+## 📊 Dashboard Features
 
 ### 1. Overview
 Displays overall customer statistics and key performance indicators.
@@ -55,9 +66,9 @@ Includes interactive risk category filtering.
 ### 5. Business Insights
 Provides contract-wise churn analysis, internet service analysis and business recommendations.
 
-## Model Performance
+## 📈 Model Performance
 
-Selected Model: Logistic Regression
+**Selected Model:** Logistic Regression
 
 | Metric | Score |
 |---|---:|
@@ -66,9 +77,9 @@ Selected Model: Logistic Regression
 | Recall | 55.88% |
 | F1 Score | 60.40% |
 
-Note: These are the reported test-set results from the current project run.
+**Note:** These are the reported test-set results from the current project run.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Customer-Intelligence-Churn-Prediction/
@@ -78,9 +89,11 @@ Customer-Intelligence-Churn-Prediction/
 │   └── prediction.py
 │
 ├── data/
+│   ├── Telco-Customer-Churn.csv
 │   └── processed/
 │
 ├── models/
+│   ├── best_churn_model.pkl
 │   └── churn_pipeline.pkl
 │
 ├── notebooks/
@@ -99,34 +112,50 @@ Customer-Intelligence-Churn-Prediction/
 └── README.md
 ```
 
-## Installation
+## ⚙️ Installation & Setup
 
-Clone the repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-Navigate to project folder:
+### 1. Clone the Repository
 
 ```bash
-cd Customer-Intelligence-Churn-Prediction
+git clone https://github.com/adsulrahul2005-crypto/customer-intelligence-churn-prediction.git
 ```
 
-Install dependencies:
+### 2. Navigate to Project Folder
+
+```bash
+cd customer-intelligence-churn-prediction
+```
+
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run Streamlit application:
+### 4. Run Streamlit Application
 
 ```bash
 python -m streamlit run app/app.py
 ```
 
-## Dataset
-IBM Telco Customer Churn Dataset.
+## 📂 Dataset
 
-## Disclaimer
+**IBM Telco Customer Churn Dataset**
+
+The dataset contains customer information, subscription details, service usage and churn status.
+
+## ⚠️ Disclaimer
+
 This project is developed for educational and portfolio purposes. Risk categories are based on demonstration probability thresholds and require business validation before real-world use.
+
+## 👨‍💻 Author
+
+**Rahul Adsul**
+
+Aspiring Data Analyst | Machine Learning Enthusiast
+
+**GitHub:** [adsulrahul2005-crypto](https://github.com/adsulrahul2005-crypto)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
